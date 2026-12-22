@@ -1,8 +1,8 @@
-### 你好，我是 XiaoPeng 👋
-**项目组长 @ 深圳云滴智慧有限公司（联通子公司）**&#8203; · Java 后端 · DDD 六边形架构 · LLM 应用工程化
+### 你好，我是 XiaoPeng
 
-🔭 开源代表作：[nl2sql-ddd](https://github.com/TuanPen/nl2sql-ddd)
+在深圳做 Java 后端，目前在一家联通子公司（深圳云滴智慧有限公司）带项目小组。
+平时主要跟 DDD 和六边形架构打交道，也在慢慢摸索 LLM 应用怎么落地。
+
+🔭 最近在整理的项目：[nl2sql-ddd](https://github.com/TuanPen/nl2sql-ddd)
+　　一个基于 DDD 六边形架构的 NL2SQL 中台，还在持续完善
 　　（语义层 · IR 校验编译 · 多租户 RBAC · SSE 流式问答 · 开放平台 SDK）
-
-✍️ 技术文章：[CSDN 博客](https://blog.csdn.net/weixin_44519874)
-📫 邮箱：（填求职邮箱） · 📄 [简历 PDF]（有就放链接，没有就先删掉这行）
